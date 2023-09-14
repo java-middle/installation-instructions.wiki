@@ -6,8 +6,11 @@ Welcome to the installation-instructions wiki!
 4. gpasswd -a username sudo
 5. exit exit
 6. sudo apt install xserver-xorg i3 slim tmux firefox-esr 
-7. sudo apt install network-manager  network-manager-openvpn
-8. sudo nmcli connection import type openvpn file myopenvp.ovpn
-9. nmcli connection up myopenvpn & nmcli connection show
-10. setxkbmap us,ru -option 'grp:caps_toggle,grp_led:scroll'
-11. sudo apt install alsa-utils
+7. setxkbmap us,ru -option 'grp:caps_toggle,grp_led:scroll'
+8. sudo apt install alsa-utils & alsamixer
+9. sudo apt install ntfs-3g
+10. sudo apt install scrot
+
+- sudo apt install network-manager  network-manager-openvpn
+- sudo nmcli connection import type openvpn file myopenvp.ovpn
+- nmcli connection up myopenvpn & nmcli connection show

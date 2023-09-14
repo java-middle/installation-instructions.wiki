@@ -10,3 +10,4 @@ Welcome to the installation-instructions wiki!
 8. sudo nmcli connection import type openvpn file myopenvp.ovpn
 9. nmcli connection up myopenvpn & nmcli connection show
 10. setxkbmap us,ru -option 'grp:caps_toggle,grp_led:scroll'
+11. sudo apt install alsa-utils

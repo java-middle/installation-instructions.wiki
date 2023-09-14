@@ -10,7 +10,7 @@ Welcome to the installation-instructions wiki!
 8. sudo apt install alsa-utils & alsamixer
 9. sudo apt install ntfs-3g
 10. sudo apt install scrot
-
+11. sudo apt install nautilus
 - sudo apt install network-manager  network-manager-openvpn
 - sudo nmcli connection import type openvpn file myopenvp.ovpn
 - nmcli connection up myopenvpn & nmcli connection show

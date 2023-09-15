@@ -13,5 +13,5 @@ Welcome to the installation-instructions wiki!
 11. sudo apt install nautilus
 - sudo apt install network-manager  network-manager-openvpn
 - sudo nmcli connection import type openvpn file myopenvp.ovpn
-- nmcli connection up myopenvpn & nmcli connection show
+- nmcli connection up myopenvpn & nmcli connection show  
 https://habr.com/ru/companies/lanit/articles/537596/
